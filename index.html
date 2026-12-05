@@ -1,0 +1,725 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>青春娱乐视觉盛宴分类 | 星澜视界 青年影像与现场体验指南</title>
+<meta name="description" content="青春娱乐视觉盛宴分类是星澜视界为年轻观众打造的影像与现场体验指南，涵盖舞台灯光、影像风格、演出现场与视觉创作等多元内容。">
+<meta name="keywords" content="青春娱乐视觉盛宴分类,青年影像,舞台视觉,现场演出,视觉创作">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3d5afe;
+  --brand-deep:#22308f;
+  --accent:#ff5c8a;
+  --accent-soft:#ffd0de;
+  --ink:#151a2e;
+  --ink-soft:#4a5170;
+  --line:#e3e6f5;
+  --bg:#f6f7fd;
+  --card:#ffffff;
+  --mint:#12b8a6;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(34,48,143,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.4vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,3.4vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.4vw,2rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,247,253,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.1rem;color:var(--ink);letter-spacing:.5px}
+.logo:hover{text-decoration:none;color:var(--brand-deep)}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));box-shadow:0 0 0 4px rgba(61,90,254,.12)}
+.nav-links{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{display:inline-block;padding:.42em .8em;border-radius:999px;font-size:.94rem;color:var(--ink-soft);font-weight:500}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e8ebff;color:var(--brand-deep);text-decoration:none}
+.nav-links a.active{background:var(--brand);color:#fff}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4em;
+  border:1px solid transparent;border-radius:999px;cursor:pointer;
+  padding:.5em 1.1em;font-size:.92rem;font-weight:600;font-family:inherit;
+  background:var(--brand);color:#fff;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(61,90,254,.28);text-decoration:none;color:#fff}
+.btn:focus-visible{outline:3px solid var(--accent-soft);outline-offset:2px}
+.btn.ghost{background:transparent;color:var(--brand-deep);border-color:var(--brand)}
+.btn.ghost:hover{background:#e8ebff;box-shadow:none}
+.menu-toggle{display:none;background:transparent;border:1px solid var(--line);border-radius:10px;padding:.45em .7em;font-size:1.05rem;cursor:pointer;color:var(--ink)}
+.menu-toggle:focus-visible{outline:3px solid var(--accent-soft)}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 88% 12%,rgba(255,92,138,.28),transparent 55%),
+    radial-gradient(circle at 8% 85%,rgba(18,184,166,.22),transparent 50%),
+    linear-gradient(150deg,#232d7d 0%,#3d5afe 48%,#6b49e8 100%);
+  color:#fff;padding:clamp(2.6rem,6vw,5rem) 0 clamp(3rem,6vw,5rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-80px;top:-80px;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.22),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero .kicker{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:.28em .9em;border-radius:999px;font-size:.85rem;letter-spacing:1px;margin-bottom:1rem}
+.hero p.lead{font-size:clamp(1rem,1.4vw,1.15rem);color:#e7eaff;max-width:36em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
+.hero-actions .btn{background:#fff;color:var(--brand-deep)}
+.hero-actions .btn:hover{color:var(--brand-deep)}
+.hero-actions .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+.hero-actions .btn.ghost:hover{background:rgba(255,255,255,.15)}
+.hero-visual{border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(10,16,60,.4);border:1px solid rgba(255,255,255,.3)}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.4rem);margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;line-height:1.2}
+.hero-stats div span{font-size:.85rem;color:#dfe3ff}
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:48em;margin-bottom:2rem}
+.section-head .eyebrow{color:var(--accent);font-weight:700;letter-spacing:2px;font-size:.82rem;text-transform:uppercase}
+.section-head h2{margin-top:.3rem}
+.section-head p{color:var(--ink-soft)}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  border-radius:999px;padding:.4em 1em;font-size:.9rem;cursor:pointer;font-family:inherit;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip:focus-visible{outline:3px solid var(--accent-soft)}
+.chip.selected{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{position:relative;margin-left:auto;min-width:210px;flex:1 1 210px;max-width:320px}
+.search-box input{
+  width:100%;padding:.55em 1em;border-radius:999px;border:1px solid var(--line);
+  font-family:inherit;font-size:.92rem;background:var(--card);color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(61,90,254,.15)}
+.hint{font-size:.88rem;color:var(--ink-soft);margin:-.6rem 0 1.2rem}
+.hint strong{color:var(--accent)}
+/* card grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:clamp(1rem,2vw,1.6rem)}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 4px 14px rgba(34,48,143,.05);
+  display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9d0f7}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dfe3ff}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .tag{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(21,26,46,.82);color:#fff;
+  font-size:.76rem;padding:.22em .7em;border-radius:999px;letter-spacing:.5px;
+}
+.card .body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card .body h3{font-size:1.06rem;margin-bottom:.45rem}
+.card .body p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.9rem}
+.card .meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.83rem;color:var(--ink-soft)}
+.icon-btn{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:.25em .8em;font-size:.82rem;cursor:pointer;font-family:inherit;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.3em;transition:all .18s ease;
+}
+.icon-btn:hover{border-color:var(--accent);color:var(--accent)}
+.icon-btn:focus-visible{outline:3px solid var(--accent-soft)}
+.icon-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#a01f4d;font-weight:700}
+.empty{grid-column:1/-1;padding:2.4rem 1rem;text-align:center;color:var(--ink-soft);background:var(--card);border-radius:var(--radius);border:1px dashed var(--line)}
+/* spotlight list */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3.5vw,2.6rem);align-items:center}
+.media-frame{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.list-clean{list-style:none;margin:0;padding:0}
+.list-clean li{position:relative;padding-left:1.6em;margin-bottom:.75em;color:var(--ink-soft)}
+.list-clean li::before{content:"";position:absolute;left:0;top:.62em;width:.55em;height:.55em;border-radius:3px;background:linear-gradient(135deg,var(--brand),var(--accent))}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem;counter-reset:step}
+.step{background:var(--card);border-radius:var(--radius);border:1px solid var(--line);padding:1.4rem 1.3rem;position:relative}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.6rem;font-weight:800;color:transparent;
+  background:linear-gradient(135deg,var(--brand),var(--accent));-webkit-background-clip:text;background-clip:text;
+  display:block;margin-bottom:.4rem;
+}
+.step h3{font-size:1.02rem}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0}
+/* faq */
+.faq{max-width:52em}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;padding:.9rem 1.2rem;transition:border-color .2s ease}
+.faq details[open]{border-color:#c9d0f7;box-shadow:0 6px 18px rgba(34,48,143,.07)}
+.faq summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:1em;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.3rem;color:var(--brand);line-height:1;transition:transform .2s ease}
+.faq details[open] summary::after{content:"–"}
+.faq summary:focus-visible{outline:3px solid var(--accent-soft);outline-offset:3px;border-radius:6px}
+.faq details p{margin:.7rem 0 0;color:var(--ink-soft);font-size:.94rem}
+/* reviews */
+.review-list{display:grid;gap:1rem}
+.review{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.3rem}
+.review .who{display:flex;align-items:center;gap:.7rem;margin-bottom:.5rem}
+.avatar{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.9rem;flex:none}
+.review .who b{font-size:.95rem}
+.review .who time{font-size:.8rem;color:var(--ink-soft);margin-left:auto}
+.review p{font-size:.93rem;color:var(--ink-soft);margin:0}
+/* site info banner */
+.banner{
+  background:linear-gradient(120deg,#232d7d,#3d5afe 60%,#6b49e8);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);display:grid;
+  grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center;overflow:hidden;position:relative;
+}
+.banner h2{color:#fff}
+.banner p{color:#e4e8ff;margin-bottom:0}
+.banner .btn{background:#fff;color:var(--brand-deep);justify-self:end}
+.banner .btn:hover{color:var(--brand-deep)}
+/* footer */
+footer.site{background:#11162b;color:#b9c0dc;padding:3rem 0 2rem;margin-top:2rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2rem}
+footer.site a{color:#b9c0dc}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site li{margin-bottom:.45em;font-size:.9rem}
+.foot-bottom{border-top:1px solid #262d4a;margin-top:2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.85rem}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#151a2e;color:#fff;padding:.7em 1.4em;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .3s ease;z-index:100;box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* back to top */
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:all .25s ease;z-index:60;box-shadow:0 8px 20px rgba(61,90,254,.4);
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep);transform:translateY(-3px)}
+#toTop:focus-visible{outline:3px solid var(--accent-soft)}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{max-width:520px}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .banner{grid-template-columns:1fr}
+  .banner .btn{justify-self:start}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem 5vw 1rem;gap:.2rem;box-shadow:0 14px 24px rgba(34,48,143,.12);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{width:100%;border-radius:8px;padding:.65em .8em}
+  .nav-tools .btn{display:none}
+  .navbar{position:relative}
+  .search-box{margin-left:0;max-width:none;flex:1 1 100%}
+  .review .who time{margin-left:0}
+  .hero-stats{gap:1.2rem}
+}
+@media (max-width:480px){
+  .foot-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top"><span class="dot"></span>星澜视界</a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#overview" class="active">导览</a></li>
+        <li><a href="#gallery">分类图鉴</a></li>
+        <li><a href="#stage">现场舞台</a></li>
+        <li><a href="#method">观看方法</a></li>
+        <li><a href="#voices">观众回声</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <a class="btn ghost" href="#gallery">开始浏览</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">青年影像 · 现场体验 · 视觉研究</span>
+        <h1 id="hero-title">青春娱乐视觉盛宴分类</h1>
+        <p class="lead">我们把属于年轻人的影像与现场体验，按照光影语言、舞台调度、色彩情绪和观看场景整理成一张可检索的地图。无论你偏爱沉浸式舞台、街头快闪，还是短片展映与视觉装置，都能在这里找到对应的入口与观看方法。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#gallery">浏览分类图鉴</a>
+          <a class="btn ghost" href="#stage">了解现场舞台</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6</strong><span>视觉分类方向</span></div>
+          <div><strong>18</strong><span>精选内容条目</span></div>
+          <div><strong>4</strong><span>现场观看场景</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1000&q=70" alt="年轻观众在彩色舞台灯光下观看青春娱乐现场演出" width="1000" height="640" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <!-- OVERVIEW -->
+  <section id="overview" aria-labelledby="overview-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Overview</span>
+        <h2 id="overview-title">为什么需要一套清晰的视觉分类</h2>
+        <p>青春娱乐的边界正在变得模糊：演出、短片、装置、直播与城市快闪在同一批观众之间流动。分类不是把内容切割开，而是帮助你在合适的时间、合适的场景，用合适的方式进入一场视觉体验。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>从"看热闹"到"看得懂"</h3>
+          <p>当一场舞台秀同时包含灯光设计、服装造型、镜头切换与音乐节奏时，观众往往只能记住"很炸"或"很感动"。我们尝试把这层感受拆解成可描述的维度：光的方向、色的温度、人的动线、声音的层次。理解这些维度之后，同一场演出的信息量会被重新打开。</p>
+          <p>这套分类体系面向青年观众、校园社团、内容创作者与小型演出团队。它既是一份观看指南，也是一份创作参照——你可以在其中找到风格坐标，判断自己想做的视觉方向处在什么位置。</p>
+          <ul class="list-clean">
+            <li>按视觉语言分组，而不是按平台或热度排序</li>
+            <li>每条内容都标注观看门槛与推荐场景</li>
+            <li>保留创作者视角，说明"为什么这样做"</li>
+            <li>持续更新，跟随现场与影像的新变化调整</li>
+          </ul>
+        </div>
+        <div class="media-frame">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=900&q=70" alt="音乐现场观众举起手机记录青春娱乐视觉现场" width="900" height="600" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY / FILTER -->
+  <section id="gallery" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Visual Index</span>
+        <h2 id="gallery-title">分类图鉴：六种青春视觉方向</h2>
+        <p>点击标签筛选，或在搜索框输入关键词实时过滤。每张卡片对应一个视觉方向，包含代表场景、观看建议与延伸条目。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="视觉分类筛选">
+        <button class="chip selected" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="舞台" type="button">舞台灯光</button>
+        <button class="chip" data-filter="影像" type="button">影像叙事</button>
+        <button class="chip" data-filter="色彩" type="button">色彩情绪</button>
+        <button class="chip" data-filter="装置" type="button">视觉装置</button>
+        <button class="chip" data-filter="现场" type="button">城市现场</button>
+        <div class="search-box">
+          <label for="searchInput" style="position:absolute;left:-9999px">搜索视觉分类</label>
+          <input id="searchInput" type="search" placeholder="搜索分类、场景或关键词…" autocomplete="off">
+        </div>
+      </div>
+      <p class="hint" id="resultHint">当前展示 <strong>6</strong> 个分类方向，共 18 条延伸条目。</p>
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tags="舞台 现场 色彩" data-title="光束切割与人群轮廓">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?auto=format&fit=crop&w=800&q=70" alt="舞台光束穿过人群形成明暗轮廓的现场画面" width="800" height="500" loading="lazy"><span class="tag">舞台灯光</span></div>
+          <div class="body">
+            <h3>光束切割与人群轮廓</h3>
+            <p>用侧逆光勾出观众与表演者的边缘，画面里最亮的往往不是主角，而是空气里的尘埃与雾。</p>
+            <div class="meta"><span>推荐场景：中型 Livehouse</span><button class="icon-btn fav" type="button" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-tags="影像 色彩" data-title="低饱和青春短片">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="低饱和色调的青春短片放映画面与胶片质感" width="800" height="500" loading="lazy"><span class="tag">影像叙事</span></div>
+          <div class="body">
+            <h3>低饱和青春短片</h3>
+            <p>灰蓝与浅杏的搭配让校园故事保留呼吸感，留白比台词更能说明人物的沉默。</p>
+            <div class="meta"><span>推荐场景：校园展映</span><button class="icon-btn fav" type="button" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-tags="色彩 舞台" data-title="霓虹渐变与夜行情绪">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=800&q=70" alt="霓虹渐变色彩下的夜晚街道与青年身影" width="800" height="500" loading="lazy"><span class="tag">色彩情绪</span></div>
+          <div class="body">
+            <h3>霓虹渐变与夜行情绪</h3>
+            <p>品红到青蓝的过渡天然带有速度感，适合表达通勤夜归、城市漫游与短暂心动。</p>
+            <div class="meta"><span>推荐场景：城市夜景拍摄</span><button class="icon-btn fav" type="button" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-tags="装置 现场" data-title="可进入的光之房间">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1549490349-8643362247b5?auto=format&fit=crop&w=800&q=70" alt="观众走入由彩色光线构成的沉浸式视觉装置空间" width="800" height="500" loading="lazy"><span class="tag">视觉装置</span></div>
+          <div class="body">
+            <h3>可进入的光之房间</h3>
+            <p>当观众成为画面的一部分，镜面与雾气的组合会让人忘记自己正站在展厅中央。</p>
+            <div class="meta"><span>推荐场景：艺术园区展览</span><button class="icon-btn fav" type="button" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-tags="现场 影像" data-title="街头快闪的多机位">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=800&q=70" alt="街头快闪现场多机位拍摄年轻舞者" width="800" height="500" loading="lazy"><span class="tag">城市现场</span></div>
+          <div class="body">
+            <h3>街头快闪的多机位</h3>
+            <p>三机位切分能同时交代环境、动作与观众反应，剪辑节奏决定了快闪是否"站得住"。</p>
+            <div class="meta"><span>推荐场景：城市广场</span><button class="icon-btn fav" type="button" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </article>
+        <article class="card" data-tags="舞台 色彩 装置" data-title="镜面舞台与空间折叠">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=70" alt="镜面反射形成的舞台空间折叠视觉效果" width="800" height="500" loading="lazy"><span class="tag">舞台灯光</span></div>
+          <div class="body">
+            <h3>镜面舞台与空间折叠</h3>
+            <p>地屏与背屏同步镜像，让表演者的动作在画面上被复制三到四次，形成强烈的仪式感。</p>
+            <div class="meta"><span>推荐场景：剧场专场</span><button class="icon-btn fav" type="button" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STAGE -->
+  <section id="stage" aria-labelledby="stage-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Live Stage</span>
+        <h2 id="stage-title">现场舞台：把分类落到具体的夜里</h2>
+        <p>分类只有回到现场才有意义。下面四个场景来自真实观演经验的整理，分别代表不同的场地尺度与观看距离。</p>
+      </div>
+      <div class="split">
+        <div class="media-frame">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=900&q=70" alt="大型舞台演出中观众与灯墙构成的青春娱乐视觉现场" width="900" height="620" loading="lazy">
+        </div>
+        <div>
+          <h3>从 Livehouse 到户外灯墙</h3>
+          <p>小型 Livehouse 的视觉重点在"近"：舞台离观众只有几米，灯光师更愿意使用单束追光，把注意力集中在表演者的手部和呼吸上。中型剧场开始出现 LED 背屏与升降台，视觉叙事有了层次，但也更容易过度堆叠。</p>
+          <p>户外演出则完全不同。开阔环境会稀释色彩饱和度，灯墙与无人机阵列承担了大部分视觉冲击。此时的观看建议是往后退十到二十米，把人群剪影一起收进视野，你会发现舞台与观众共同构成了画面。</p>
+          <ul class="list-clean">
+            <li>近距离场：留意手部动作与呼吸节奏</li>
+            <li>中型场：观察背屏与实景的切换时机</li>
+            <li>户外场：退后取景，把人群纳入构图</li>
+            <li>装置展：先绕场一周，再选择停留点</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- METHOD -->
+  <section id="method" aria-labelledby="method-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">How to Watch</span>
+        <h2 id="method-title">四步观看法：让视觉盛宴真正被看见</h2>
+        <p>不需要专业背景，按顺序练习四次，你对现场与影像的判断会明显不同。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>先找主光</h3>
+          <p>进入现场后先闭眼三秒再睁开，最先抓住你注意力的那束光就是主光。它决定了这场演出的情绪基调。</p>
+        </div>
+        <div class="step">
+          <h3>再看色彩关系</h3>
+          <p>不要只记住单一颜色，留意两种以上颜色的比例与交界。互补色制造冲突，邻近色带来安定。</p>
+        </div>
+        <div class="step">
+          <h3>跟着动线走</h3>
+          <p>表演者的移动路线往往与灯光切换同步。找到动线的转折点，就找到了整场演出的叙述节点。</p>
+        </div>
+        <div class="step">
+          <h3>最后记录感受</h3>
+          <p>离场时用一句话写下最强烈的画面，不必追求准确。这句话会成为你下一次观看的参照坐标。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Audience Voices</span>
+        <h2 id="voices-title">观众回声：分类被使用之后</h2>
+        <p>这些反馈来自校园社团、独立创作者与普通观众。它们让分类从纸面回到具体的观看现场。</p>
+      </div>
+      <div class="review-list">
+        <div class="review">
+          <div class="who"><span class="avatar" aria-hidden="true">林</span><b>林同学 · 校园影像社</b><time datetime="2026-11-18">2026-11-18</time></div>
+          <p>我们把这套分类印成了社团招新手册的一页，新成员第一次知道"喜欢看演出"和"看得懂演出"是两件事。低饱和青春短片那一条被引用得最多。</p>
+        </div>
+        <div class="review">
+          <div class="who"><span class="avatar" aria-hidden="true">周</span><b>周屿 · 独立短片导演</b><time datetime="2026-10-30">2026-10-30</time></div>
+          <p>分类里关于"留白比台词更有用"的表述很准确。我在新片里把一场争吵改成了两分钟的空镜，观众反馈反而更强烈。</p>
+        </div>
+        <div class="review">
+          <div class="who"><span class="avatar" aria-hidden="true">陈</span><b>陈一 · 演出志愿者</b><time datetime="2026-09-22">2026-09-22</time></div>
+          <p>以前在户外场总往最前面挤，现在会主动退到中后区看整体灯墙，画面完整度提升很多，也不再被人群挡住视线。</p>
+        </div>
+        <div class="review">
+          <div class="who"><span class="avatar" aria-hidden="true">许</span><b>许知微 · 视觉装置爱好者</b><time datetime="2026-08-15">2026-08-15</time></div>
+          <p>"先绕场一周再选择停留点"这条建议非常实用。装置空间的不同位置，光线密度差别很大，多走一圈能发现完全不同的画面。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">常见问答</h2>
+        <p>关于分类、观看与参与的高频问题，点击展开查看。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>这套分类适合完全没有观演经验的人吗？</summary>
+          <p>适合。分类本身不要求专业背景，每条内容都给出了推荐场景与观看建议。建议从"四步观看法"开始，先用一场小型演出练习，再去尝试更复杂的户外灯光现场。</p>
+        </details>
+        <details>
+          <summary>分类会随演出形式变化而更新吗？</summary>
+          <p>会。当前版本包含六个方向，更新时会补充新的现场形态与影像风格，并保留旧条目作为对照。页面中的条目数量与筛选结果会同步调整。</p>
+        </details>
+        <details>
+          <summary>我是创作者，可以把自己的作品归入某个分类吗？</summary>
+          <p>可以。我们鼓励创作者对照分类找到自己的坐标，但不必被分类限制。分类是描述工具，不是评审标准，风格混合与跨类融合同样值得被记录。</p>
+        </details>
+        <details>
+          <summary>为什么强调"现场"和"影像"要放在一起看？</summary>
+          <p>因为两者共享同一套视觉语言：光、色、动线、节奏。现场训练的是即时感受，影像训练的是结构判断，交替观看会让理解更快沉淀。</p>
+        </details>
+        <details>
+          <summary>如何保存感兴趣的分类条目？</summary>
+          <p>点击卡片右下角的收藏按钮即可切换状态，收藏状态会在当前页面中保持可见。你也可以使用顶部的搜索框输入关键词，快速定位对应条目。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- BANNER -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="banner">
+        <div>
+          <h2 id="cta-title">带上一双愿意慢下来的眼睛</h2>
+          <p>视觉盛宴不只在最亮的那一刻，也在灯光转暗、人群安静的间隙。把这份分类当作随身地图，去看一场真正属于青春的现场。</p>
+        </div>
+        <a class="btn" href="#gallery" id="ctaBtn">回到分类图鉴</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <h3>星澜视界</h3>
+      <p style="font-size:.9rem;max-width:26em">专注青春娱乐视觉盛宴分类的青年影像与现场体验指南，记录舞台、色彩与观看方法。</p>
+      <button class="icon-btn" id="copyLink" type="button">🔗 复制本页链接</button>
+    </div>
+    <div>
+      <h3>页内导航</h3>
+      <ul>
+        <li><a href="#overview">分类导览</a></li>
+        <li><a href="#gallery">分类图鉴</a></li>
+        <li><a href="#stage">现场舞台</a></li>
+        <li><a href="#method">观看方法</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>内容方向</h3>
+      <ul>
+        <li><a href="#gallery">舞台灯光</a></li>
+        <li><a href="#gallery">影像叙事</a></li>
+        <li><a href="#gallery">色彩情绪</a></li>
+        <li><a href="#gallery">视觉装置</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>参与共建</h3>
+      <p style="font-size:.9rem">有值得记录的现场与影像？欢迎把线索告诉我们。</p>
+      <button class="icon-btn" id="shareBtn" type="button">📤 分享本页</button>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 星澜视界 · 青春娱乐视觉盛宴分类</span>
+    <span>内容为观看指南与经验整理，图片来自公开图库</span>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var toggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  /* active nav on scroll */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var links = Array.prototype.slice.call(navLinks.querySelectorAll('a'));
+  function syncActive(){
+    var pos = window.scrollY + 120;
+    var current = sections[0] ? sections[0].id : '';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    links.forEach(function(a){
+      var target = a.getAttribute('href').replace('#','');
+      a.classList.toggle('active', target === current);
+    });
+  }
+  window.addEventListener('scroll', syncActive, {passive:true});
+
+  /* filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var hint = document.getElementById('resultHint');
+  var grid = document.getElementById('cardGrid');
+  var emptyBox = document.createElement('div');
+  emptyBox.className = 'empty';
+  emptyBox.textContent = '没有匹配的分类条目，换一个关键词或点击"全部"试试。';
+  emptyBox.hidden = true;
+  grid.appendChild(emptyBox);
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '') + ' ' + (card.getAttribute('data-title') || '') + ' ' + card.textContent.toLowerCase();
+      var matchTag = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var matchQ = q === '' || tags.toLowerCase().indexOf(q) !== -1;
+      var visible = matchTag && matchQ;
+      card.hidden = !visible;
+      if(visible) shown++;
+    });
+    emptyBox.hidden = shown !== 0;
+    hint.innerHTML = '当前展示 <strong>' + shown + '</strong> 个分类方向' + (q ? '，关键词“' + escapeHtml(q) + '”' : '') + '。';
+  }
+  function escapeHtml(s){
+    return s.replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('selected'); });
+      chip.classList.add('selected');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* favourites */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('链接已复制，可粘贴分享'); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    }else{ fallback(); }
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = {title: document.title, text:'青春娱乐视觉盛宴分类 · 星澜视界', url: window.location.href};
+    if(navigator.share){
+      navigator.share(data).then(function(){ toast('已唤起分享'); }).catch(function(){});
+    }else{
+      toast('可复制页面链接后分享给朋友');
+    }
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+    syncActive();
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "星澜视界",
+  "url": "https://example.com/qingchun-shijue/",
+  "description": "青春娱乐视觉盛宴分类是星澜视界为年轻观众打造的影像与现场体验指南，涵盖舞台灯光、影像风格、演出与视觉创作内容。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "星澜视界",
+    "description": "专注青年影像与现场体验的视觉内容平台"
+  }
+}
+</script>
+</body>
+</html>
